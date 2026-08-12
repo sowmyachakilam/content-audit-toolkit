@@ -1,0 +1,3 @@
+content_id,title,url_or_location,content_type,audience,owner,last_updated,status,notes
+EX-001,Getting started,/docs/getting-started,Guide,New users,Documentation team,2026-01-15,Keep,Fictional example
+EX-002,Legacy setup,/docs/legacy-setup,Guide,Administrators,Unknown,2023-04-10,Review,Potentially outdated
